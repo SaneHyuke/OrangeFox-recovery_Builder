@@ -51,6 +51,11 @@ BOARD_RAMDISK_USE_LZMA := true
 OF_ENABLE_LPTOOLS := 1
 OF_DYNAMIC_FULL_SIZE := 6442450944
 
+# Redução de tamanho (partição recovery = 53MB)
+TW_EXTRA_LANGUAGES := false
+FOX_REMOVE_AAPT := 1
+FOX_EXCLUDE_NANO_EDITOR := 1
+
 # Compressão, Magiskboot e Utilitários
 OF_USE_LZMA_COMPRESSION := 1
 OF_USE_MAGISKBOOT := 1
