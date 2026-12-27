@@ -311,8 +311,7 @@ jobs:
           export USE_CCACHE=0
 
           export ALLOW_MISSING_DEPENDENCIES=true
-          export BOARD_RAMDISK_USE_LZ4=true
-          export BOARD_RECOVERYIMAGE_PARTITION_SIZE=53687091
+          export BOARD_RAMDISK_USE_LZMA=true
           export FOX_BUILD_TYPE="Unofficial"
           export OF_MAINTAINER="${{ github.event.inputs.maintainer || 'SaneHyuke' }}"
           export TW_DEVICE_VERSION="R${MANIFEST_BRANCH}-${DEVICE_CODENAME^^}"
