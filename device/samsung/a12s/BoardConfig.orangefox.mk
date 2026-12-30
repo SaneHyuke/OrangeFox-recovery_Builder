@@ -1,7 +1,5 @@
-#
-# OrangeFox R14.1 — Overlay de BoardConfig para samsung/a12s (SM-A127F)
+## OrangeFox R16.0 — Overlay de BoardConfig para samsung/a12s (SM-A127F)
 # Plataforma: exynos850
-#
 
 # Compatibilidade de compilação
 ALLOW_MISSING_DEPENDENCIES := true
@@ -10,17 +8,17 @@ FOX_TARGET_DEVICES := a12s
 TARGET_RECOVERY_DEVICE_MODULES += libion
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery.fstab
 
-# Cmdline de boot do recovery (alinhado com A12s-DevTree / Exynos 850)
+# Cmdline de boot do recovery (Exynos 850)
 BOARD_KERNEL_CMDLINE += androidboot.usbcontroller=13600000.dwc3 androidboot.usbconfigfs=true
 BOARD_KERNEL_CMDLINE += loop.max_part=15 reboot=panic_warm androidboot.init_fatal_reboot_target=system
 BOARD_USES_METADATA_PARTITION := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 
-# Informações da Build OrangeFox R14.1
+# Informações da Build OrangeFox R16.0
 FOX_MAINTAINER_PATCH_VERSION := 1
 FOX_BUILD_TYPE := Unofficial
 OF_MAINTAINER := SaneHyuke
-TW_DEVICE_VERSION := R14.1-A12S
+TW_DEVICE_VERSION := R16.0-A12S
 
 # Geometria da Tela e Notch (Samsung Galaxy A12s — 720x1600)
 OF_SCREEN_H := 1600
@@ -30,7 +28,7 @@ OF_STATUS_INDENT_LEFT := 48
 OF_STATUS_INDENT_RIGHT := 48
 OF_HIDE_NOTCH := 1
 OF_ALLOW_DISABLE_NAVBAR := 0
-OF_CLOCK_POS := 1
+OF_CLOCK_POS := 0
 
 # Splash Screen / Logo de Boot do Recovery
 OF_SPLASH_MAX_SIZE := 512
@@ -38,7 +36,7 @@ OF_NO_SPLASH_CHANGE := 0
 
 # Controle de Brilho e Lanterna
 TW_MAX_BRIGHTNESS := 255
-TW_DEFAULT_BRIGHTNESS := 160
+TW_DEFAULT_BRIGHTNESS := 255
 OF_FL_PATH1 := /sys/class/camera/flash/rear_flash
 
 # Segurança, AVB 2.0 e Partições (Dynamic Partitions)

@@ -1,10 +1,6 @@
 #!/usr/bin/env bash
-#
-# Variáveis de ambiente OrangeFox R14.1 para a12s
-#
-
+## Variáveis de ambiente OrangeFox R16.0 para samsung/a12s
 FDEVICE="a12s"
-
 fox_get_target_device() {
   local chkdev=$(echo "$BASH_SOURCE" | grep -w "$FDEVICE")
   if [ -n "$chkdev" ]; then
@@ -26,10 +22,12 @@ if [ "$1" = "$FDEVICE" ] || [ "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
   export FOX_MAINTAINER_PATCH_VERSION="1"
   export FOX_BUILD_TYPE="Unofficial"
   export OF_MAINTAINER="SaneHyuke"
-  export TW_DEVICE_VERSION="R14.1-A12S"
+  export TW_DEVICE_VERSION="R16.0-A12S"
   export OF_SCREEN_H=1600
+  export OF_SCREEN_W=720
   export OF_STATUS_H=80
   export OF_HIDE_NOTCH=1
+  export OF_CLOCK_POS=0
   export OF_SPLASH_MAX_SIZE=512
   export OF_NO_SPLASH_CHANGE=0
   export OF_USE_MAGISKBOOT=1

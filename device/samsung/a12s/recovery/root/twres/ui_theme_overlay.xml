@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OrangeFox Recovery Custom UI Theme Overlay -->
+<recovery>
+  <variables>
+    <variable name="of_accent_color" value="#D97706" />
+    <variable name="of_accent_soft" value="#FBBF24" />
+    <variable name="of_background_color" value="#111827" />
+    <variable name="of_surface_color" value="#1E293B" />
+    <variable name="of_status_bar_height" value="80" />
+    <variable name="of_clock_position" value="0" />
+    <variable name="of_hide_notch" value="1" />
+    <variable name="of_show_battery_percent" value="1" />
+    <variable name="of_tile_radius" value="12" />
+    <variable name="of_grid_density" value="comfortable" />
+    <variable name="of_splash_custom_emblem" value="1" />
+  </variables>
+</recovery>

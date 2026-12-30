@@ -1,14 +1,11 @@
 #!/system/bin/sh
-
-COUNTER_FILE="/cache/recovery/recovery_counter"
-MAX_RETRIES=5
-
-current_count=$(cat $COUNTER_FILE)
-new_count=$((current_count + 1))
-
-echo $new_count > $COUNTER_FILE
-
-if [ $new_count -ge $MAX_RETRIES ]; then
-    echo "Reiniciando al sistema después de múltiples reinicios en recovery."
-    /system/bin/reboot
-fi
+# Script de auto-restart do recovery daemon em caso de watchdog timeout
+LOGTAG="FoxAutoRestart"
+echo "[$LOGTAG] Iniciando monitoramento de watchdog do recovery..."
+while true; do
+  if ! pgrep -x "recovery" > /dev/null; then
+    echo "[$LOGTAG] Daemon recovery reiniciando..."
+    start recovery || /sbin/recovery &
+  fi
+  sleep 15
+done

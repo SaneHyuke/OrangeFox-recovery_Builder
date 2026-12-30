@@ -1,7 +1,3 @@
-#
-# Copyright (C) 2026 The OrangeFox Recovery Project
-#
-
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/fox_a12s.mk
 
